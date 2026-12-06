@@ -1,2 +1,2 @@
 # EF_coures34
-learning EntityFramework
+learning EntityFramework 2026
